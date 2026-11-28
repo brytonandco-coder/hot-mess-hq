@@ -13,7 +13,7 @@ If you'd rather do it by hand, in the Claude app's Code tab:
 /plugin install hot-mess-hq@hot-mess-hq
 ```
 
-Then start a new chat and say **Set up Hot Mess HQ**.
+Then start a new session in the same Code tab (the New session button, not a chat in the Chat tab) and say **Set up Hot Mess HQ**.
 
 ## What's inside
 
@@ -27,6 +27,7 @@ One plugin, `hot-mess-hq`:
 | `hq-weather` | Today's forecast and one nudge on the Morning Briefing | 6am |
 | `hq-video` | First edit and revisions of your videos, saved to your own Google Drive | When you ask from the Content Studio |
 | `hq-brand`, `hq-business`, `hq-carousel`, `hq-kitchen` | Brand Brain, business numbers, animated carousels, recipes and grocery lists | When you ask from the page |
+| `sf-marketing-plan`, `sf-offer`, `sf-customer`, `sf-freebie`, `sf-sales-page`, `sf-course`, `sf-instagram`, `sf-video-series`, `sf-pinterest`, `sf-launch`, `sf-ads` | The Sales Floor (paid add-on): coaching for your plan, offer, customer, freebie, pages, course, Instagram, videos, Pinterest, launch and ads, saved straight into your HQ | When you say the words on a Sales Floor card (only once the add-on is unlocked) |
 
 The helpers only run while the Claude app is open on your computer.
 
