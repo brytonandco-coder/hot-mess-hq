@@ -60,7 +60,7 @@ These hold in every skill, even if she asks otherwise. Explain why in one friend
 
 ## Where her answers live (read here, save here, nothing anywhere else)
 
-All paths are in her private space on the HQ page (the url is in `hq-map.md`). When a Sales Floor skill says "her notes" or names a notes section, it means the home in this table.
+All paths are in her private space on the HQ page (the url is the `Page:` line in `~/Hot Mess HQ/settings.md`, as `hq-map.md` says). When a Sales Floor skill says "her notes" or names a notes section, it means the home in this table.
 
 | What a skill calls it | ONE home | How |
 |---|---|---|

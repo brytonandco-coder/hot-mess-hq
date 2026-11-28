@@ -4,8 +4,9 @@ Every Hot Mess HQ skill reads this first.
 
 ## The page
 
-- **Hot Mess HQ page:** https://claude.ai/artifact/Nu1XwbHb1vbhppMTjdBnN2
-  (Bryton's shared page. Every mom opens the same page; each one's saves go to her own private space that nobody else can read, Bryton included. When Bryton moves to a new page, she changes this one line and the plugin update carries it to everyone.)
+- **Hot Mess HQ page:** her page link is the `Page:` line in `~/Hot Mess HQ/settings.md` (see "Her computer" below). Read it from there every time. The link is never written in this plugin, because the plugin's files are public.
+  - No settings file, or no `Page:` line: run the hq-setup skill (it asks her for the link), or tell her: "Say set up Hot Mess HQ to connect me first." Never guess a link.
+  (Each page is shared by many clients. Each one's saves go to her own private space that nobody else can read, Bryton included.)
 - Link straight to a room: add `#content` (The Studio), `#today`, `#home`.
 
 ## Her private space (ArtifactData tool, `url` = the page above)
@@ -90,7 +91,7 @@ Her voice sets every word. This sets what a piece says and how it's built. Use i
 
 ## Her computer
 
-Her settings from the setup skill live in `Hot Mess HQ/settings.md` in her home folder (`~/Hot Mess HQ/settings.md`): her Google Drive folder on this computer (if she has Google Drive for desktop), her Raw videos folder, her finished videos folder, and the video editing skill she uses. If the file is missing, run the hq-setup skill first, or tell her: "Say set up Hot Mess HQ to connect me first."
+Her settings from the setup skill live in `Hot Mess HQ/settings.md` in her home folder (`~/Hot Mess HQ/settings.md`): her Hot Mess HQ page link (`Page:`), her Google Drive folder on this computer (if she has Google Drive for desktop), her Raw videos folder, her finished videos folder, and the video editing skill she uses. If the file is missing, run the hq-setup skill first, or tell her: "Say set up Hot Mess HQ to connect me first."
 
 ## Scheduled jobs (made by hq-setup, only with her OK)
 

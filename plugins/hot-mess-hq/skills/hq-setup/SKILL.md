@@ -11,6 +11,7 @@ She probably got here from the "Finish setting up" checklist on her Morning Brie
 
 ## 1. Check the page connects
 
+0. Find her page link. If `~/Hot Mess HQ/settings.md` has a `Page:` line, use it. If not, ask: "Open your Hot Mess HQ in your browser, copy the link from the address bar at the top, and paste it here." It must start with `https://claude.ai/` and contain `/artifact/`; if it doesn't, ask once more and explain where the address bar is. Use that link as "the page" from here on.
 1. ArtifactData `get`, `url` = the page, `collection` `data/users/me/hq/dash`, `doc_id` `profile`.
    - Found with a `name`: say "Hi <name>, I can see your Hot Mess HQ." and go on.
    - Not found: say "Open your Hot Mess HQ page once and answer the welcome questions, then come back and say set up Hot Mess HQ." Stop.
@@ -42,7 +43,7 @@ Write `~/Hot Mess HQ/settings.md` (make the folder):
 
 ```
 # Hot Mess HQ settings (made by the hq-setup skill)
-Page: <the page link from the map>
+Page: <her page link from step 1>
 Name: <her name>
 Google Drive on this computer: <path or "none">
 Raw videos (look in all of these, newest first):
