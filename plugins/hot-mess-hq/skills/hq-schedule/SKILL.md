@@ -7,7 +7,7 @@ description: Schedules a post she approved in the Post planner of her Hot Mess H
 
 First read `../../reference/hq-map.md`.
 
-Her pressing **Schedule it** in the Post planner is her OK to schedule exactly that post, with that caption, on those networks, at that time. Never post right away, never change the time, the networks or the caption, and never schedule anything else.
+Her pressing **Schedule it** in the Post planner is her OK to schedule exactly that post, with that caption, on those networks, at that time. Never post right away, never change the time, the networks or the caption, and never schedule anything else. That button is the OK, in a scheduled run too: never hold a post back to wait for her to say it again in a chat.
 
 ## 1. What she sent
 
@@ -17,7 +17,7 @@ Find her matching record: `query` `data/users/me/hq/posts` where `reqId` == the 
 
 ## 2. Get the file ready
 
-- **Video:** the full-quality file from her Finished videos folder (or the Drive id in the request). If the tool limits size, make a copy that fits (H.264, AAC, `-crf 23 -maxrate 8M`, under 250 MB) and keep her original.
+- **Video:** the full-quality file from her Finished videos folder (or the Drive id in the request). Check its size first: if it's only the half-size draft (540x960 or 960x540, because she never pressed "make my final video"), make the final first with hq-video part C, then use that. If the tool limits size, make a copy that fits (H.264, AAC, `-crf 23 -maxrate 8M`, under 250 MB) and keep her original.
 - **Carousel:** read the saved carousel (`data/users/me/hq/carousels/<id>`). If her Google Drive has `Hot Mess HQ files/Carousels/<title>/` (the animated version), use those files in order; otherwise draw the still slides as 1080x1350 PNGs from the saved slides in her Brand Brain colors (the hq-carousel design) and use those.
 - **YouTube:** the first caption line is the title (100 characters at most, no `<` or `>`), the rest is the description.
 
@@ -28,6 +28,7 @@ Use the first way that works:
 | Her tool | How |
 |---|---|
 | Metricool (the one we recommend) | See "Metricool, step by step" below. |
+| Riverside | The Riverside connector: `platform_list_studios` for her studio, `media_create_recording_upload` (one part; PUT the file to the link and keep the ETag), `media_finalize_recording_upload`, wait for `platform_get_recording`, `editing_create_edit_from_recording`, then for each ticked network `social_upload_create` with `clipId` = the edit id, `composeSettings: {}`, `scheduledAt` = her time with her offset, and the account from `social_get_connected_platforms`. Instagram: `caption`, `shareToFeed: true`. Facebook: `description`, `publishAs: "REEL"` for vertical. TikTok: `title` = caption (cut to fit), `PUBLIC_TO_EVERYONE`. YouTube: `YOUTUBE_SHORTS` for vertical, `public`, title and description from section 2. LinkedIn: `description`, `PUBLIC`. Riverside can't post to Pinterest: leave it out and say so. Check each with `social_get_upload_status`. |
 | Postiz | The Postiz plugin (postiz skill, with her Postiz key). Upload the media, then create the post for her channels at that time. |
 | GoHighLevel | The GoHighLevel connector's social planner tools if she has it: find her connected accounts, upload the media, create the post at that time. If not, Zapier as below. |
 | Buffer, Later, Hootsuite, Coachful, her CRM, or another tool | Its own Claude connector if one is connected. If not, the Zapier connector, if she has one with an action for that tool. If neither, section 4. |
